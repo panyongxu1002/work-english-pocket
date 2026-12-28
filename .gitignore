@@ -1,0 +1,12 @@
+.DS_Store
+._*
+Speaking-*
+*.m4a
+*.webm
+*.mp3
+*.ogg
+*.aac
+*.wav
+!listen-[1-4].wav
+!voice/[abc][0-9].wav
+.env*

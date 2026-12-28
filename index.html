@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f8f8"><meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow"><title>每日听说 · 工作英语</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23005853' width='40' height='40' rx='12'/%3E%3Cpath stroke='%23adffd6' stroke-width='4' stroke-linecap='round' d='M10 17v6M17 9v22M24 13v14M31 17v6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="daily.css"><script defer src="clips.js"></script><script defer src="lessons.js"></script><link rel="stylesheet" href="coach.css?v=4"><script defer src="coach.js?v=3"></script>
+<link rel="stylesheet" href="recorder.css?v=6"><script defer src="recorder.js?v=6"></script><script defer src="daily.js?v=5"></script>
+<link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<script defer src="offline.js"></script>
+<style>#offline-state{color:#28655a;font-size:.85rem;margin:3px 0 8px;line-height:1.45}body{padding-bottom:env(safe-area-inset-bottom)}</style>
+</head><body>
+<svg hidden xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M2 10v4M7 6v12M12 2v20M17 7v10M22 10v4"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></symbol>
+<symbol id="ears" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 0118 0v3"/><rect x="3" y="12" height="8" width="5" rx="2"/><rect x="16" y="12" height="8" width="5" rx="2"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M3 5v5h5M3 10a9 9 0 1 1 2 9"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a5 5 0 010 6M19 5a10 10 0 010 14"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></symbol>
+</defs></svg>
+<main>
+<header><div class="brand"><span><svg><use href="#sound"/></svg></span>工作英语</div>
+<div><button id="walk" class="plain"><svg><use href="#ears"/></svg>散步听</button><button id="menu" class="plain"><svg><use href="#list"/></svg>课程表</button></div></header>
+<div role="status" id="offline-state"></div>
+<div id="storage" role="status"></div>
+<div class="meta"><span id="meta"></span><button id="backToday" hidden>回到今日</button><span id="flag"></span></div>
+<h1 id="heading"></h1><p id="goal"></p>
+<nav id="steps" aria-label="学习步骤"></nav>
+<section id="soundboard">
+<div class="top"><b id="spot"></b><span id="duration"></span></div>
+<div id="captions" aria-live="polite"><div id="en" lang="en"></div><div id="cn"></div></div>
+<div id="lineWave" aria-hidden="true"></div>
+<audio id="player" playsinline preload="auto"></audio>
+<div class="transport"><button id="play"><i></i><span>播放</span></button><button id="again" aria-label="本段从头播放"><svg><use href="#repeat"/></svg>重播</button>
+<label class="pace"><select id="speed" aria-label="选择语速"><option value="0.6">0.60×</option><option value="0.75">0.75×</option><option value="0.85">0.85×</option><option value="1">1.00×</option></select></label></div>
+<div class="subswitch"><button aria-pressed="true" id="showEN">英文原文</button><button aria-pressed="true" id="showZH">中文翻译</button></div>
+<div id="problem" role="status"></div></section>
+<div class="under"><button id="speedTip" class="plain">怎样选语速？</button><a id="direct" rel="noopener" target="_blank">单独打开音频</a></div>
+<button id="speaking" class="block" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg>最后 1 分钟 · 脱稿录音</button>
+<section id="lesson"></section>
+<div class="pair" id="move"><button id="prev">上一步</button><button id="next" class="primary"></button></div>
+<section id="extras"></section>
+<footer>外部视频需联网 · 进度和录音保存在当前浏览器 · 网站不上传录音<br><a href="practice.html">原来的来电听辨与查单短讯</a></footer>
+<dialog id="sheet" aria-labelledby="sheetTitle"><div class="row"><h2 id="sheetTitle"></h2><button id="closeSheet" aria-label="关闭"><svg><use href="#x"/></svg></button></div><div id="inside"></div></dialog>
+<noscript>请在浏览器中开启 JavaScript。</noscript>
+</main>
+</body></html>

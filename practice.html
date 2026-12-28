@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f8fa"><meta name="robots" content="noindex,nofollow">
+<title>自由练习 · 听一句，回一句 · 工作英语</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23005853' width='40' height='40' rx='12'/%3E%3Cpath stroke='%23adffd6' stroke-width='4' stroke-linecap='round' d='M10 17v6M17 9v22M24 13v14M31 17v6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script src="./clips.js" defer></script><link rel="stylesheet" href="coach.css?v=3"><script defer src="coach.js?v=3"></script><script defer src="app.js?v=3"></script>
+</head>
+<body>
+<svg hidden xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M2 10v4M7 6v12M12 2v20M17 7v10M22 10v4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M11 8h5M11 12h4"/></symbol>
+<symbol id="heads" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 0118 0v3"/><rect x="3" y="12" height="8" width="5" rx="2"/><rect x="16" y="12" height="8" width="5" rx="2"/></symbol>
+<symbol id="redo" viewBox="0 0 24 24"><path d="M3 5v5h5M3 10a9 9 0 1 1 2 9"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="pencil" viewBox="0 0 24 24"><path d="m5 14 11-11 5 5L10 19l-7 2zM13 6l5 5"/></symbol>
+</defs></svg>
+<main>
+<header><a href="./" class="brand" aria-label="回到每日课"><span class="logo"><svg><use href="#wave"/></svg></span>回到每日课</a><button id="notes" class="flat"><svg><use href="#book"/></svg>我的笔记</button></header>
+<div class="switch"><button id="hear" aria-pressed="true"><svg><use href="#heads"/></svg>来电听辨</button><button id="write" aria-pressed="false"><svg><use href="#pencil"/></svg>查单短讯</button></div>
+<div class="line"><h1 id="title">听一句，回一句</h1><span id="count">第 1 / 4 句</span></div>
+<p id="intro">先听原速，试着接一句，再看原话。</p>
+<nav id="pager" aria-label="选择练习"></nav>
+<section id="audioPanel" class="panel">
+<div class="line topline"><b id="name">模拟来电 01</b><span id="clock">0:00 / 0:04</span></div>
+<div class="wave" id="waveform" aria-hidden="true"></div>
+<audio preload="auto" id="audio" playsinline></audio>
+<div class="controls"><button id="play"><span id="mark"></span><b id="playLabel">听原速</b></button>
+<button id="replay" aria-label="从头重播"><svg><use href="#redo"/></svg>重播</button><button id="rate" aria-label="切换播放速度">1.0×</button></div>
+<p id="status" role="status"></p>
+</section>
+<div id="fallback"><a id="direct" target="_blank" rel="noopener">没听到？单独打开音频</a></div>
+<section id="scenario" class="panel" hidden><small id="scene"></small><p id="task"></p></section>
+<section class="card">
+<label id="gistLabel" for="gist">第一遍听到了什么？</label>
+<textarea id="gist" rows="2" placeholder="用中文记下大意，漏掉的可以留空。" maxlength="600"></textarea>
+<label id="tryLabel" for="attempt">你会怎么回？</label>
+<textarea id="attempt" rows="2" lang="en" autocapitalize="sentences" spellcheck="false" placeholder="用熟悉的英语试一句，口头回答也可以。" maxlength="600"></textarea>
+<div id="practiceCoach"></div>
+<div class="actions"><button id="show" class="cta" aria-controls="reveal" aria-expanded="false">核对原话和回应</button><button id="next">下一句</button></div>
+<div id="reveal" hidden>
+<small id="spoken">对方的原话</small><p class="english" id="original" lang="en"></p><p id="meaning"></p>
+<p id="tip"></p><small id="model">一种回应</small><p class="english" id="example" lang="en"></p><p id="cn"></p>
+</div>
+<div id="reflect" hidden><h2>这次最卡在哪一步？</h2><div id="choices"></div><p class="tip" id="feedback" aria-live="polite"></p>
+<button id="continue" class="cta">下一句</button></div>
+</section>
+<footer>AI 模拟练习 · 不录音，不上传答案<br>笔记只在本页保留，关闭前可导出。请勿填写真实交易资料。</footer>
+<noscript>请用开启 JavaScript 的浏览器打开练习。</noscript>
+</main>
+<dialog id="modal" aria-labelledby="noteTitle">
+<div class="line"><h2 id="noteTitle">我的笔记</h2><button id="dismiss" aria-label="关闭笔记"><svg><use href="#close"/></svg></button></div>
+<p>可让老师换个数字、时间或条件，再问一次。</p>
+<pre id="report"></pre>
+<div class="actions"><button class="cta" id="copy">复制笔记</button><a id="save" download="工作英语笔记.txt">下载 TXT</a></div>
+<p role="status" id="copied"></p>
+</dialog>
+</body></html>

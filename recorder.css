@@ -1,0 +1,48 @@
+#speaking{margin:2px 0 14px;color:#005c55;background:#e3f5ee;border:1px solid #b9ddd1}
+#sheet.recall{padding:20px;border:0;border-radius:22px;max-height:94vh;max-height:94dvh}
+#sheet.recall>.row{margin-bottom:2px}
+#sheet.recall #sheetTitle{font-size:1.32rem;letter-spacing:-.025em}
+#sheet.recall #closeSheet{border-radius:50%;background:#f0f5f5}
+.recall .voice-intro{margin:0 0 15px;color:#496967}
+.voice-questions{border-radius:15px;padding:3px 14px;background:#eaf6f3}
+#inside .voice-questions p{margin:0;padding:13px 0;display:flex;align-items:center;gap:11px;border-radius:0;line-height:1.45;font-size:1.05rem;font-weight:530}
+.voice-questions b{display:grid;place-items:center;width:24px;height:24px;background:#ccebe0;color:#155747;font:650 .9rem system-ui;border-radius:50%;flex:none}
+.voice-questions .tip+.tip{border-top:1px solid #cde7de}
+.voice-controls,.voice-exports{display:flex;align-items:center;gap:10px}
+.voice-controls{margin-top:16px;border-radius:16px;background:#103f3e;padding:10px}
+.mic-toggle{border-radius:11px;background:#b7f6ce;color:#103e34;font-size:1rem;min-height:51px;flex:1;gap:10px}
+.mic-toggle::before{content:"";display:block;width:15px;height:15px;background:#c3353a;border-radius:50%;box-shadow:0 0 0 4px #fff7}
+.mic-toggle.live{background:#fff0ec;color:#912c26}
+.mic-toggle.live::before{border-radius:3px;box-shadow:none}
+.mic-toggle:disabled{opacity:.77}
+.voice-time{color:white;font:600 1.22rem ui-monospace,monospace;min-width:86px;letter-spacing:.03em;text-align:center}
+.voice-hint,.voice-help,.voice-status{font-size:.9rem;color:#46605f;line-height:1.5}
+.voice-hint{text-align:center}
+.voice-help input,.voice-results select{width:100%;max-width:100%;min-width:0;font-size:1rem}
+.voice-help summary{font-size:.92rem}
+.voice-results select{margin-top:8px}
+.voice-status:empty,.voice-results:empty{display:none}
+.voice-status{color:#026358;font-weight:560}
+.voice-results{border-top:1px solid #dceae7}
+#inside .voice-results .row{margin-bottom:0;gap:4px}
+.voice-results .voice-label{font-size:.9rem;font-weight:600}
+#inside .voice-results audio{margin:0 0 11px;width:100%;height:48px}
+.voice-exports>*{flex:1;min-height:46px}
+.voice-exports>.primary{flex:1.6;color:white;background:#00645c}
+.voice-remove{font-size:.9rem;color:#8b453e;flex:none;padding:5px}
+.voice-box .attention{color:#863e14;background:#fff2dd;border-radius:10px;padding:8px 10px;font-size:.94rem}
+@media(max-width:420px),(max-height:720px){
+ #sheet.recall{padding:15px}
+ #inside .voice-questions p{font-size:1rem;padding:11px 0;gap:9px}
+ .voice-controls{margin-top:13px}
+ .voice-exports>*{padding:9px 6px}
+ .voice-time{min-width:74px}
+ .voice-questions{padding:2px 11px}
+}
+@media(max-height:550px){.voice-controls{position:sticky;top:0;z-index:1}}
+
+.voice-exports.voice-folder{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.voice-folder .primary{grid-column:1/-1;font-size:1rem}
+.voice-folder .plain[hidden]+a{grid-column:1/-1;background:transparent}
+.voice-folder button:disabled{opacity:.65;cursor:wait}
+.voice-folder button[hidden]{display:none}
