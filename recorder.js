@@ -181,7 +181,7 @@ const voicePractice=(()=>{
    pop();selected=r;results.replaceChildren();
    if(!r)return;
    const file=new File([r.bytes],r.name,{type:r.type,lastModified:r.when});
-   const label=node('p','第 '+lesson+' 课 · '+new Date(r.when).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}),'voice-label');
+   const label=node('p',(lesson===15?'日会练习':'第 '+lesson+' 课')+' · '+new Date(r.when).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}),'voice-label');
    preview=node('audio');preview.controls=true;preview.preload='metadata';preview.setAttribute('aria-label','回听这次录音');
    previewURL=URL.createObjectURL(file);preview.src=previewURL;
    const download=node('a','下载音频','btn');download.href=previewURL;download.download=file.name;

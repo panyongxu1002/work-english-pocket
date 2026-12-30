@@ -1,0 +1,42 @@
+header{margin:0 0 16px}
+.home{font-weight:650;text-decoration:none;font-size:1.05rem;padding:9px 0}
+header label,.note,#step,#intro,#prompt{font-size:.93rem;color:#476565}
+header select{background:#e0efeb;color:#13524b;padding:7px 10px}
+.meta{color:#12695d;font-weight:630;min-height:34px;font-size:.9rem}
+#notice,#audioStatus:not(:empty){background:#fff2d7;color:#74431b;font-size:.92rem;border-radius:12px;padding:12px;margin:10px auto}
+.report{margin-top:17px;padding:16px 20px 12px;border-radius:21px;color:white;background:linear-gradient(145deg,#125956,#092f35);box-shadow:0 10px 22px -15px #073d3d9c}
+.report .row{padding-bottom:6px}
+.report h2{font-size:1rem;color:#b1f5da}
+#all{color:#0e493e;background:#baf4d6}
+.line{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:14px 0;border-top:1px solid #ffffff24}
+.line div{min-width:0}
+.line [lang=en]{font-size:clamp(1.13rem,4.8vw,1.38rem);font-weight:600;line-height:1.35;letter-spacing:-.012em}
+.zh{font-size:.96rem;line-height:1.46}
+[lang=en]+.zh{margin-top:4px}
+.report .zh{color:#cee6e0}
+[data-mode=cn] [lang=en],[data-mode=en] .zh{display:none}
+[data-mode=cn] .zh{color:white;font-size:1.1rem;margin:0}
+.play{width:44px;height:44px;flex:none;padding:0;border-radius:50%;font-size:1rem;background:#e3f4ee;color:#0c6153}
+.report .play{color:#baf4d6;background:#ffffff13;border:1px solid #ffffff52}
+.modes,.switches{display:flex;gap:6px}
+.modes{padding-top:10px;border-top:1px solid #ffffff24}
+.modes button,.switches button{flex:1;padding:8px 4px}
+.modes button{background:transparent;color:#cce4e2;font-size:.91rem}
+.modes [aria-pressed=true]{background:#ffffff26;color:white}
+#qa,#rescue{margin:14px 0}
+#qa h2,#rescue h2{margin:0}
+#prompt{margin:7px 0 12px}
+.solid{background:#00675b;color:white}
+#question,#reply{padding:0 12px;margin-top:12px;border-radius:14px;background:#edf3f5}
+#reply{background:#e4f6e9;color:#104b3f}
+#qa .line,#rescue .line{font-size:1rem;border:0}
+#qa .line [lang=en],#rescue .line [lang=en]{font-size:1.1rem}
+#rescue .line+.line{border-top:1px solid #e1ebea}
+#rescue .line:last-child{padding-bottom:0}
+#rescue .zh,#qa .zh{color:#45645f}
+#reply .play{background:#fff}
+#reply+.switches{margin-top:10px}
+#nextQ{background:#fff;color:#075b53;border:1px solid #bcd4d1}
+#record{width:100%;min-height:50px;font-size:1rem}
+.note{margin:10px 4px;font-size:.86rem}
+@media(max-width:400px){.report{padding:12px 14px 9px}.line{padding:12px 0}.modes button{font-size:.86rem}.line{gap:6px}}
